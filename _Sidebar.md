@@ -1,4 +1,11 @@
-Modelo Conceptual
-* [Enunciado del Proyecto](Enunciado-del-Proyecto)
-* [Modelo Conceptual](Modelo-Conceptual)
+**Modelo Conceptual**
+* [Enunciado del proyecto](Enunciado-del-Proyecto)
+* [Modelo conceptual](Modelo-Conceptual)
+-----
+**Análisis**
+* [Requerimientos](Requerimientos)
+* [Historias de usuario](Historias-de-usuario)
+-----
+**Diseño UML de la solución**
+* [Diseño UML de la solución](Diseño-UML-de-la-solución)
 -----

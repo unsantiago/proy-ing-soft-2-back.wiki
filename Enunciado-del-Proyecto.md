@@ -1,3 +1,12 @@
-## Renta de vivienda por días - Gestión de clientes
+## Mika Za: Renta de vivienda por días - Gestión de clientes
 -------------
-La empresa MiKa Za busca incursionar en el negocio de alquiler de inmuebles por días mediante una plataforma digital. El objetivo es ofrecer a los usuarios una experiencia de reserva de hospedaje sencilla y personalizada. 
+### Introducción
+MiKa Za es una empresa que busca incursionar en el mercado del alquiler de inmuebles por días. La empresa quiere ofrecer una plataforma online que facilite a los usuarios la búsqueda, reserva y pago de alquileres de inmuebles de forma segura, eficiente y con una experiencia de usuario excepcional. 
+
+### Objetivo
+El objetivo de este proyecto es desarrollar una aplicación web completa y robusta que satisfaga las necesidades de los usuarios que buscan alquilar un inmueble. La aplicación debe ser fácil de usar, intuitiva y segura, y debe ofrecer una amplia gama de funcionalidades para que la experiencia de alquiler sea lo más satisfactoria posible para ambas partes.
+
+### Descripción de funcionalidades
+La empresa requiere para su plataforma la funcionalidad de búsqueda de inmuebles con los filtros: Ciudad, zona, precio por persona, fecha de entrada y salida, número de personas (adultos y niños), tipo de alojamiento (apartamento, casa, habitación, etc.) y servicios adicionales (wifi, aire acondicionado, piscina, etc.), para que luego de hecha la búsqueda presente los resultados en donde por cada inmueble se aprecie información general como: las fotos del inmueble, una descripción corta, ubicación, precio por noche, valor total de la reserva, calificación del inmueble y del anfitrión. Una vez se seleccione el inmueble, el cliente será redirigido a la página principal del inmueble en donde se observará información más específica y amplia: todas las fotos del inmueble, descripción detallada del anfitrión con logros (si los tiene), descripción detallada del inmueble (demás servicios adicionales) y un cuadro para confirmar la fecha de reserva. También debe tener un cuadro de comprobación de disponibilidad en donde posteriormente se realizará la reserva.
+
+Para poder realizar la reserva el usuario debe estar registrado en la plataforma, en caso de no estarlo en la página de la reserva se deberá pedir el inicio de sesión (en donde se pedirá correo y contraseña) o en su defecto el registro del usuario (en donde se pedirán los datos: Nombres, apellidos, tipo de identificación, número de identificación, correo y teléfono), se enviará un correo de confirmación en el cual se encontrará un link de activación de cuenta, posterior a la activación el usuario ya podrá iniciar sesión normalmente.

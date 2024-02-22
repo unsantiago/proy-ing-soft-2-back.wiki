@@ -12,15 +12,23 @@
 
 | Concepto        | Descripción          | Observaciones  |
 | ------------- |-------------| -----|
-| X | X | X |
-| X | X | X |
-| X | X | X |
-| X | X | X |
-| X | X | X |
-| X | X | X |
-| X | X | X |
-| X | X | X |
-| X | X | X |
+| `id` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
 
 
 
@@ -36,12 +44,19 @@ Modelo Conceptual 2 - Desarrollado por Mónica Gallego
 
 | Concepto        | Descripción          | Observaciones  |
 | ------------- |-------------| -----|
-| X | X | X |
-| X | X | X |
-| X | X | X |
-| X | X | X |
-| X | X | X |
-| X | X | X |
-| X | X | X |
-| X | X | X |
-| X | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |
+| `X` | X | X |

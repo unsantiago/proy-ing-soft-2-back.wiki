@@ -39,7 +39,7 @@
 -------------------------------------
 
 <p align="center">
-  <img src="https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png" alt="Modelo Conceptual 2">
+  <img src="https://github.com/unsantiago/proy-ing-soft-2/blob/main/wiki/class-diagram.png" alt="Modelo Conceptual 2">
 </p>
 
 <p align="center">

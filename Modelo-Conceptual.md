@@ -11,7 +11,7 @@
 </p>
 
 | Concepto        | Descripción          | Observaciones  |
-| :-------------: |-------------| -----|
+| :-----: |-------------| -----|
 | `usuario` | Representa a los usuarios que utilizan la plataforma para buscar y reservar inmuebles. Tiene atributos como nombre, apellido, correo electrónico, contraseña, tipo de identificación, número de identificación etc. | X |
 | `perfil` | Esta entidad está relacionada con el usuario y almacena información como historial de reservas, lista de lugares favoritos, calificaciones de experiencias, etc. | X |
 | `inmueble` | Representa los distintos inmuebles disponibles para alquilar. Contiene atributos como dirección, precio por noche, número de habitaciones, capacidad máxima de personas, etc. | X |
@@ -43,7 +43,7 @@ Modelo Conceptual 2 - Desarrollado por Mónica Gallego
 </p>
 
 | Concepto        | Descripción          | Observaciones  |
-| :-------------: |-------------| -----|
+| :------: |-------------| -----|
 | `X` | X | X |
 | `X` | X | X |
 | `X` | X | X |

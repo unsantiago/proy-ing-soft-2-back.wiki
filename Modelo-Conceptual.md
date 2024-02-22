@@ -45,7 +45,7 @@
 <p align="center">
 Modelo Conceptual 2 - Desarrollado por Mónica Gallego
 </p>
-![](https://github.com/unsantiago/proy-ing-soft-2/blob/main/wiki/class-diagram.png)
+
 | Concepto        | Descripción          | Observaciones  |
 | :------: |-------------| -----|
 | `X` | X | X |

@@ -22,13 +22,17 @@
 | `anfitrión` | Representa a la persona que ofrece el inmueble en alquiler. Tiene atributos como nombre, descripción, logros, etc. | X |
 | `funcionario` | Representa a los usuarios con roles administrativos en el sistema, tiene atributos como nombre, apellido, cargo, nivel de acceso, etc. | X |
 | `reporte` | Representa los reportes que se pueden generar para el funcionario administrativo, como el reporte de inmuebles más pedidos por ciudad. | X |
-| `X` | X | X |
-| `X` | X | X |
-| `X` | X | X |
-| `X` | X | X |
-| `X` | X | X |
-| `X` | X | X |
-| `X` | X | X |
+| `usuario - perfil` | Un Usuario puede tener un Perfil asociado. | X |
+| `usuario - reserva` | Un Usuario puede realizar varias Reservas. | X |
+| `reserva - inmueble` | Una Reserva está asociada a un Inmueble. | X |
+| `inmueble - servicio_adicional` | Un Inmueble puede tener varios Servicios Adicionales. | X |
+| `inmueble - anfitrión` | Un Inmueble está asociado a un Anfitrión. | X |
+| `anfitrión - inmueble` | Un Anfitrión puede tener varios Inmuebles. | X |
+| `reserva - pago` | Una Reserva está asociada a un Pago. | X |
+| `pago - reserva` | Un Pago está asociado a una Reserva. | X |
+| `reporte - funcionario` | Un Reporte es generado por un Funcionario. | X |
+| `funcionario - reporte` | Un Funcionario puede generar varios Reportes. | X |
+| `inmueble - ciudad` | Un Inmueble está asociado a una Ciudad. | X |
 
 
 

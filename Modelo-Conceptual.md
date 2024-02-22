@@ -47,20 +47,10 @@ Modelo Conceptual 2 - Desarrollado por Mónica Gallego
 </p>
 
 | Concepto        | Descripción          | Observaciones  |
-| :------: |-------------| -----|
-| `X` | X | X |
-| `X` | X | X |
-| `X` | X | X |
-| `X` | X | X |
-| `X` | X | X |
-| `X` | X | X |
-| `X` | X | X |
-| `X` | X | X |
-| `X` | X | X |
-| `X` | X | X |
-| `X` | X | X |
-| `X` | X | X |
-| `X` | X | X |
-| `X` | X | X |
-| `X` | X | X |
-| `X` | X | X |
+| :-----: |-------------| -----|
+| `usuario` | Muestra listado de usuarios que utilizan la aplicación para buscar y reservar inmuebles. Tiene atributos como nombre, apellido, Nacionalidad, tipo de identificación, UsuarioID (número de identificación) y Foto de Perfil. | X |
+| `inmueble` | Representa los distintos inmuebles disponibles para alquilar. Contiene atributos como InmuebleID, Descripcion, PrecioNoche, MaxPersonas, Calificacion, Ubicacion, CiudadID | X |
+| `reserva` | Representa una reserva realizada por un usuario para un inmueble específico. Tiene atributos como ReservaID, fecha de entrada, fecha de salida, hora de llegada, cantidad de huéspedes, estado de la reserva (confirmada, cancelada, pendiente) y el pago total | X |
+| `ciudad` | Representa las ciudades donde se encuentran los inmuebles disponibles. Contiene atributos como nombre de la ciudad y el identificador de la ciudad  | X |
+| `servicio` | Representa los servicios adicionales que pueden ofrecer los inmuebles, como wifi, aire acondicionado, piscina, etc. Contiene atributos como el identificador del servicio y el nombre del servicio | X |
+| `cancelación` | Representa las políticas de los mootivos de cancelación y el monto a devolver al Usuario. Tiene atributos como PoliticaID, tiempo de cancelación y porcentaje de reembolso | X |

@@ -13,4 +13,5 @@ Para poder realizar la reserva el usuario debe estar registrado en la plataforma
 
 Al usuario iniciar sesión deberá tener la opción de acceder a la pantalla de perfil donde encontrará opciones de edición de perfil, historial de reservas, calificación de la experiencia, lista de favoritos con los inmuebles que más le interesan al usuario.
 
-Una vez el usuario haya iniciado sesión puede iniciar el proceso de reserva del inmueble en donde deberá confirmar la fecha de ingreso y salida, hora de llegada, huéspedes, método de pago (PSE), 
+Una vez el usuario esté autenticado y en la página del inmueble que desea alquilar podrá iniciar el proceso de reserva del inmueble en donde deberá confirmar la fecha de ingreso y salida, hora de llegada, huéspedes, método de pago (PSE), y finalizar el proceso de reserva haciendo el pago del cual será notificado mediante correo con los datos de reserva y de pago.
+

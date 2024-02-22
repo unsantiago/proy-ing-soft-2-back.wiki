@@ -11,4 +11,6 @@ La empresa requiere para su plataforma la funcionalidad de búsqueda de inmueble
 
 Para poder realizar la reserva el usuario debe estar registrado en la plataforma, en caso de no estarlo en la página de la reserva se deberá pedir el inicio de sesión (en donde se pedirá correo y contraseña) o en su defecto el registro del usuario (en donde se pedirán los datos: Nombres, apellidos, tipo de identificación, número de identificación, correo y teléfono), se enviará un correo de confirmación en el cual se encontrará un link de activación de cuenta, posterior a la activación el usuario ya podrá iniciar sesión normalmente.
 
+Al usuario iniciar sesión deberá tener la opción de acceder a la pantalla de perfil donde encontrará opciones de edición de perfil, historial de reservas, calificación de la experiencia, lista de favoritos con los inmuebles que más le interesan al usuario.
+
 Una vez el usuario haya iniciado sesión puede iniciar el proceso de reserva del inmueble en donde deberá confirmar la fecha de ingreso y salida, hora de llegada, huéspedes, método de pago (PSE), 

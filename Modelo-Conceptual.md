@@ -12,27 +12,27 @@
 
 | Concepto        | Descripción          | Observaciones  |
 | :-----: |-------------| -----|
-| `usuario` | Representa a los usuarios que utilizan la plataforma para buscar y reservar inmuebles. Tiene atributos como nombre, apellido, correo electrónico, contraseña, tipo de identificación, número de identificación etc. | X |
-| `perfil` | Esta entidad está relacionada con el usuario y almacena información como historial de reservas, lista de lugares favoritos, calificaciones de experiencias, etc. | X |
-| `inmueble` | Representa los distintos inmuebles disponibles para alquilar. Contiene atributos como dirección, precio por noche, número de habitaciones, capacidad máxima de personas, etc. | X |
-| `reserva` | Representa una reserva realizada por un usuario para un inmueble específico. Tiene atributos como fecha de entrada, fecha de salida, número de huéspedes, estado de la reserva (confirmada, cancelada, pendiente), etc. | X |
-| `pago` | Representa la información relacionada con el pago de una reserva, como el método de pago utilizado, el monto total, estado del pago, etc. | X |
-| `ciudad` | Representa las ciudades donde se encuentran los inmuebles disponibles. Contiene atributos como nombre de la ciudad, código postal, etc. | X |
-| `servicio_adicional` | Representa los servicios adicionales que pueden ofrecer los inmuebles, como wifi, aire acondicionado, piscina, etc. | X |
-| `anfitrión` | Representa a la persona que ofrece el inmueble en alquiler. Tiene atributos como nombre, descripción, logros, etc. | X |
-| `funcionario` | Representa a los usuarios con roles administrativos en el sistema, tiene atributos como nombre, apellido, cargo, nivel de acceso, etc. | X |
-| `reporte` | Representa los reportes que se pueden generar para el funcionario administrativo, como el reporte de inmuebles más pedidos por ciudad. | X |
-| `usuario - perfil` | Un Usuario puede tener un Perfil asociado. | X |
-| `usuario - reserva` | Un Usuario puede realizar varias Reservas. | X |
-| `reserva - inmueble` | Una Reserva está asociada a un Inmueble. | X |
-| `inmueble - servicio_adicional` | Un Inmueble puede tener varios Servicios Adicionales. | X |
-| `inmueble - anfitrión` | Un Inmueble está asociado a un Anfitrión. | X |
-| `anfitrión - inmueble` | Un Anfitrión puede tener varios Inmuebles. | X |
-| `reserva - pago` | Una Reserva está asociada a un Pago. | X |
-| `pago - reserva` | Un Pago está asociado a una Reserva. | X |
-| `reporte - funcionario` | Un Reporte es generado por un Funcionario. | X |
-| `funcionario - reporte` | Un Funcionario puede generar varios Reportes. | X |
-| `inmueble - ciudad` | Un Inmueble está asociado a una Ciudad. | X |
+| `usuario` | Representa a los usuarios que utilizan la plataforma para buscar y reservar inmuebles. Tiene atributos como nombre, apellido, correo electrónico, contraseña, tipo de identificación, número de identificación etc. |  |
+| `perfil` | Esta entidad está relacionada con el usuario y almacena información como historial de reservas, lista de lugares favoritos, calificaciones de experiencias, etc. |  |
+| `inmueble` | Representa los distintos inmuebles disponibles para alquilar. Contiene atributos como dirección, precio por noche, número de habitaciones, capacidad máxima de personas, etc. |  |
+| `reserva` | Representa una reserva realizada por un usuario para un inmueble específico. Tiene atributos como fecha de entrada, fecha de salida, número de huéspedes, estado de la reserva (confirmada, cancelada, pendiente), etc. |  |
+| `pago` | Representa la información relacionada con el pago de una reserva, como el método de pago utilizado, el monto total, estado del pago, etc. |  |
+| `ciudad` | Representa las ciudades donde se encuentran los inmuebles disponibles. Contiene atributos como nombre de la ciudad, código postal, etc. |  |
+| `servicio_adicional` | Representa los servicios adicionales que pueden ofrecer los inmuebles, como wifi, aire acondicionado, piscina, etc. |  |
+| `anfitrión` | Representa a la persona que ofrece el inmueble en alquiler. Tiene atributos como nombre, descripción, logros, etc. |  |
+| `funcionario` | Representa a los usuarios con roles administrativos en el sistema, tiene atributos como nombre, apellido, cargo, nivel de acceso, etc. |  |
+| `reporte` | Representa los reportes que se pueden generar para el funcionario administrativo, como el reporte de inmuebles más pedidos por ciudad. |  |
+| `usuario - perfil` | Un Usuario puede tener un Perfil asociado. |  |
+| `usuario - reserva` | Un Usuario puede realizar varias Reservas. |  |
+| `reserva - inmueble` | Una Reserva está asociada a un Inmueble. |  |
+| `inmueble - servicio_adicional` | Un Inmueble puede tener varios Servicios Adicionales. |  |
+| `inmueble - anfitrión` | Un Inmueble está asociado a un Anfitrión. |  |
+| `anfitrión - inmueble` | Un Anfitrión puede tener varios Inmuebles. |  |
+| `reserva - pago` | Una Reserva está asociada a un Pago. |  |
+| `pago - reserva` | Un Pago está asociado a una Reserva. |  |
+| `reporte - funcionario` | Un Reporte es generado por un Funcionario. |  |
+| `funcionario - reporte` | Un Funcionario puede generar varios Reportes. |  |
+| `inmueble - ciudad` | Un Inmueble está asociado a una Ciudad. |  |
 
 
 
@@ -48,9 +48,9 @@ Modelo Conceptual 2 - Desarrollado por Mónica Gallego
 
 | Concepto        | Descripción          | Observaciones  |
 | :-----: |-------------| -----|
-| `usuario` | Muestra listado de usuarios que utilizan la aplicación para buscar y reservar inmuebles. Tiene atributos como nombre, apellido, Nacionalidad, tipo de identificación, UsuarioID (número de identificación) y Foto de Perfil. | X |
-| `inmueble` | Representa los distintos inmuebles disponibles para alquilar. Contiene atributos como InmuebleID, Descripcion, PrecioNoche, MaxPersonas, Calificacion, Ubicacion, CiudadID | X |
-| `reserva` | Representa una reserva realizada por un usuario para un inmueble específico. Tiene atributos como ReservaID, fecha de entrada, fecha de salida, hora de llegada, cantidad de huéspedes, estado de la reserva (confirmada, cancelada, pendiente) y el pago total | X |
-| `ciudad` | Representa las ciudades donde se encuentran los inmuebles disponibles. Contiene atributos como nombre de la ciudad y el identificador de la ciudad  | X |
-| `servicio` | Representa los servicios adicionales que pueden ofrecer los inmuebles, como wifi, aire acondicionado, piscina, etc. Contiene atributos como el identificador del servicio y el nombre del servicio | X |
-| `cancelación` | Representa las políticas de los mootivos de cancelación y el monto a devolver al Usuario. Tiene atributos como PoliticaID, tiempo de cancelación y porcentaje de reembolso | X |
+| `usuario` | Muestra listado de usuarios que utilizan la aplicación para buscar y reservar inmuebles. Tiene atributos como nombre, apellido, Nacionalidad, tipo de identificación, UsuarioID (número de identificación) y Foto de Perfil. |  |
+| `inmueble` | Representa los distintos inmuebles disponibles para alquilar. Contiene atributos como InmuebleID, Descripcion, PrecioNoche, MaxPersonas, Calificacion, Ubicacion, CiudadID |  |
+| `reserva` | Representa una reserva realizada por un usuario para un inmueble específico. Tiene atributos como ReservaID, fecha de entrada, fecha de salida, hora de llegada, cantidad de huéspedes, estado de la reserva (confirmada, cancelada, pendiente) y el pago total |  |
+| `ciudad` | Representa las ciudades donde se encuentran los inmuebles disponibles. Contiene atributos como nombre de la ciudad y el identificador de la ciudad  |  |
+| `servicio` | Representa los servicios adicionales que pueden ofrecer los inmuebles, como wifi, aire acondicionado, piscina, etc. Contiene atributos como el identificador del servicio y el nombre del servicio |  |
+| `cancelación` | Representa las políticas de los mootivos de cancelación y el monto a devolver al Usuario. Tiene atributos como PoliticaID, tiempo de cancelación y porcentaje de reembolso |  |

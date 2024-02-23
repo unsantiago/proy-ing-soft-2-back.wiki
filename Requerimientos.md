@@ -1,8 +1,8 @@
 | Código       | Descripción          | Rol  | Usuario Funcional |
 | ------------- |-------------| ----- | ------ |
-| RQ-01 | El usuario puede realizar la búsqueda del inmueble a través de filtros como: Ciudad, zona, precio por persona, tipo de alojamiento y servicios adicionales | Desarrollador | Iván Sánchez |
-| RQ-02 | La aplicación muestra el listado o presenta los resultados respecto a la búsqueda del inmueble a través de los filtros mencionados en el RQ-01. Permitiéndole al usuario visualizar de forma detallada el inmueble | Desarrollador| Iván Sánchez |
-| RQ-03 | X | X | `X` |
+| RQ-01 | La aplicación permitirá al usuario la búsqueda del inmueble a través de filtros como: Ciudad, zona, Precio por persona, tipo de alojamiento y servicios adicionales con el propósito de facilitar al usuario la búsqueda de inmuebles que se ajusten a sus preferencias y necesidades | Desarrollador | Iván Sánchez |
+| RQ-02 | La aplicación mostrará los resultados detallados a partir de la búsqueda que realiza el usuario acorde a aquellos inmuebles que cumplen con los criterios de búsqueda tales como: Ciudad, zona, Precio por persona, tipo de alojamiento y servicios adicionales | Desarrollador| Iván Sánchez |
+| RQ-03 | El usuario visualizará la información detallada del inmueble tal como: Fotos del inmueble, descripción detallada del anfitrión, descripción detallada del inmueble, servicios adicionales (con costo extra sobre el valor total a pagar), estado del inmueble (Disponible, no disponible) seleccionado el cual se ajustó a sus preferencias y necesidades| X | Iván Sánchez |
 | RQ-04 | X | X | `X` |
 | RQ-05 | X | X | `X` |
 | RQ-06 | X | X | `X` |

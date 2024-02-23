@@ -3,7 +3,7 @@
 
 
 <p align="center">
-  <img src="https://github.com/unsantiago/proy-ing-soft-2/blob/main/wiki/Modelo_conceptual.png" alt="Modelo Conceptual 1">
+  <img src="https://github.com/unsantiago/proy-ing-soft-2/blob/main/wiki/Modelo_conceptual_Santiago.png" alt="Modelo Conceptual 1">
 </p>
 
 <p align="center">

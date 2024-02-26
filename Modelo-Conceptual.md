@@ -20,6 +20,7 @@
 | `ciudad` | Representa las ciudades donde se encuentran los inmuebles disponibles. Contiene atributos como nombre de la ciudad, código postal, etc. |  |
 | `servicioadicional` | Representa los servicios adicionales que pueden ofrecer los inmuebles, como wifi, aire acondicionado, piscina, etc. |  |
 | `anfitrión` | Representa a la persona que ofrece el inmueble en alquiler. Tiene atributos como nombre, descripción, logros, etc. |  |
+| `cancelación` | Representa las políticas de cancelación de reserva y de devolución de dinero. |  |
 | `funcionario` | Representa a los usuarios con roles administrativos en el sistema, tiene atributos como nombre, apellido, cargo, nivel de acceso, etc. |  |
 | `reporte` | Representa los reportes que se pueden generar para el funcionario administrativo, como el reporte de inmuebles más pedidos por ciudad. |  |
 | `usuario - perfil` | Un Usuario puede tener un Perfil asociado. |  |

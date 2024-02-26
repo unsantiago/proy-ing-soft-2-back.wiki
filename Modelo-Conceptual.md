@@ -23,7 +23,7 @@
 | `cancelación` | Representa las políticas de cancelación de reserva y de devolución de dinero. |  |
 | `funcionario` | Representa a los usuarios con roles administrativos en el sistema, tiene atributos como nombre, apellido, cargo, nivel de acceso, etc. |  |
 | `reporte` | Representa los reportes que se pueden generar para el funcionario administrativo, como el reporte de inmuebles más pedidos por ciudad. |  |
-| `usuario - perfil` | Un Usuario puede tener un Perfil asociado. |  |
+| `usuario - reporteusuario` | Un Usuario puede tener un reporte asociado donde puede observar su lista de reservas, inmuebles favoritos, etc. |  |
 | `usuario - reserva` | Un Usuario puede realizar varias Reservas. |  |
 | `reserva - inmueble` | Una Reserva está asociada a un Inmueble. |  |
 | `inmueble - servicio_adicional` | Un Inmueble puede tener varios Servicios Adicionales. |  |

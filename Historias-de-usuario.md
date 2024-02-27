@@ -1,8 +1,8 @@
 | Código | Nombre | Descripción | Responsable |
 | --- | --- | --- | --- |
 | [HU-001](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90001) |  |  |  |
-| [HU-002]() |  |  |  |
-| [HU-003]() |  |  |  |
+| [HU-002](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90002) |  |  |  |
+| [HU-003](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90003) |  |  |  |
 | [HU-004]() |  |  |  |
 | [HU-005]() |  |  |  |
 | [HU-006]() |  |  |  |

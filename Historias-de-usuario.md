@@ -1,8 +1,8 @@
 | Código | Nombre | Descripción | Responsable |
 | --- | --- | --- | --- |
-| [HU-001](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90001) |  |  |  |
-| [HU-002](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90002) |  |  |  |
-| [HU-003](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90003) |  |  |  |
+| [HU-001](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90001) | Búsqueda de inmuebles. | Como usuario, quiero poder buscar inmuebles por ciudad, zona, precio por persona, fecha de entrada y salida, número de personas, tipo de alojamiento y servicios adicionales, para encontrar opciones que se ajusten a mis necesidades. |  |
+| [HU-002](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90002) | Visualización de información detallada del inmueble. | Como usuario, quiero poder ver información detallada de un inmueble seleccionado, incluyendo todas las fotos disponibles, descripción detallada del anfitrión y del inmueble, y servicios adicionales, para tomar una decisión informada sobre mi reserva. |  |
+| [HU-003](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90003) | Verificar disponibilidad del inmueble. | Como usuario, quiero poder verificar la disponibilidad de un inmueble para las fechas deseadas, para asegurarme de que puedo reservarlo en el momento deseado. |  |
 | [HU-004](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90004) |  |  |  |
 | [HU-005](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90005) |  |  |  |
 | [HU-006](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90006) |  |  |  |

@@ -5,11 +5,11 @@
 | [HU-003](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90003) | Verificar disponibilidad del inmueble. | Como usuario, quiero poder verificar la disponibilidad de un inmueble para las fechas deseadas, para asegurarme de que puedo reservarlo en el momento deseado. |  |
 | [HU-004](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90004) | Filtrar resultados por disponibilidad. | Como usuario, quiero poder filtrar los resultados de la búsqueda para mostrar solo los inmuebles disponibles para las fechas de mi interés, para facilitar la selección de un inmueble disponible. |  |
 | [HU-005](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90005) |  |  |  |
-| [HU-006](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90006) |  |  |  |
-| [HU-007](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90007) |  |  |  |
-| [HU-008](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90008) |  |  |  |
-| [HU-009](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90009) |  |  |  |
-| [HU-010](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900010) |  |  |  |
+| [HU-006](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90006) | Iniciar proceso de reserva de inmueble | Como usuario autenticado, quiero poder iniciar el proceso de reserva de un inmueble seleccionado, ingresando la fecha de ingreso y salida, hora de llegada, número de huéspedes, método de pago y confirmación de huéspedes adicionales. |  |
+| [HU-007](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90007) | Simular pasarela de pago y enviar correo de confirmación. | Como usuario, después de finalizar el proceso de reserva de un inmueble, quiero que se simule una pasarela de pago y recibir un correo de confirmación con los datos de la reserva y de pago. |  |
+| [HU-008](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90008) | Visualización de detalles de reserva en perfil de usuario. | Como usuario autenticado, quiero poder ver los detalles de mis reservas en mi perfil, incluyendo información como fecha de reserva, fechas de estadía, inmueble reservado, precio total y estado de la reserva. |  |
+| [HU-009](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90009) | Cancelación de reserva. | Como usuario autenticado, quiero poder cancelar una reserva realizada, conociendo las políticas de cancelación establecidas por la plataforma. |  |
+| [HU-010](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900010) | Gestión de favoritos. | Como usuario autenticado, quiero poder agregar inmuebles a mi lista de favoritos para poder acceder fácilmente a ellos en el futuro. |  |
 | [HU-011](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900011) |  |  |  |
 | [HU-012](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900012) |  |  |  |
 | [HU-013](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900013) |  |  |  |

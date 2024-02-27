@@ -12,7 +12,7 @@
 | [HU-010](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900010) | Gestión de favoritos. | Como usuario autenticado, quiero poder agregar inmuebles a mi lista de favoritos para poder acceder fácilmente a ellos en el futuro. |  |
 | [HU-011](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900011) |  |  |  |
 | [HU-012](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900012) |  |  |  |
-| [HU-013](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900013) |  |  |  |
+| [HU-013](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900013) | Generar reporte de inmuebles más pedidos por ciudad. | Como funcionario administrativo, quiero poder generar un reporte que muestre los inmuebles más pedidos por ciudad, para poder tomar decisiones comerciales y estratégicas basadas en esta información. |  |
 | [HU-014](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900014) |  |  |  |
 | [HU-015](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900015) |  |  |  |
 | [HU-016](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900016) |  |  |  |

@@ -13,7 +13,7 @@
 | [HU-011](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900011) |  |  |  |
 | [HU-012](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900012) |  |  |  |
 | [HU-013](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900013) | Generar reporte de inmuebles más pedidos por ciudad. | Como funcionario administrativo, quiero poder generar un reporte que muestre los inmuebles más pedidos por ciudad, para poder tomar decisiones comerciales y estratégicas basadas en esta información. | @unsantiago |
-| [HU-014](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900014) | xxxx | xxxxx | xxxxx |
+| [HU-014](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900014) | Registro de Transacciones - Cancelaciones | Al momento de que el usuario realice una cancelación de reserva según lo establecido en la HU-005 debe quedar registrado las transacciones relacionadas con las cancelaciones dependiendo el monto del reembolso con el fin de que quede con su histórico asociado a la reserva realizada y auditado en la aplicación | @MonicaNGG  |
 | [HU-015](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900015) |  |  |  |
 | [HU-016](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900016) |  |  |  |
 | [HU-017](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900017) |  |  |  |

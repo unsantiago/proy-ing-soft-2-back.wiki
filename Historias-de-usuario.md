@@ -16,7 +16,7 @@
 | [HU-014](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900014) | Registro de Transacciones - Cancelaciones | Al momento de que el usuario realice una cancelación de reserva según lo establecido en la HU-005 debe quedar registrado las transacciones relacionadas con las cancelaciones dependiendo el monto del reembolso con el fin de que quede con su histórico asociado a la reserva realizada y auditado en la aplicación | @MonicaNGG  |
 | [HU-015](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900015) | Confirmación de Registro por Correo | Después de registrarme, como usuario, quiero recibir un correo de confirmación con un enlace de activación de cuenta para poder iniciar sesión con normalidad | @MonicaNGG |
 | [HU-016](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900016) | Acceso a Perfil y Calificación de Experiencias | Como usuario registrado, quiero tener la opción de acceder a mi perfil en la aplicación para gestionar mis datos y poder calificar mis experiencias con las últimas reservas | @MonicaNGG |
-| [HU-017](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900017) |  |  |  |
+| [HU-017](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900017) | Administrar roles de usuario | Como administrador de la plataforma, quiero poder crear usuarios con rol de funcionario, para que puedan acceder a funcionalidades administrativas de la aplicación. | @unsantiago |
 | [HU-018](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900018) |  |  |  |
 | [HU-019](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900019) |  |  |  |
 | [HU-020](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900020) |  |  |  |

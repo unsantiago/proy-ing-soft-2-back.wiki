@@ -9,3 +9,6 @@
 **Diseño UML de la solución**
 * [Diseño UML de la solución](Diseño-UML-de-la-solución)
 -----
+**Backlog**
+* [Backlog Priorizado](Backlog-priorizado)
+-----

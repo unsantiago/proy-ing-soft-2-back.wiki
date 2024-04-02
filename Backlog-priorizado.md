@@ -1,5 +1,5 @@
 ## Backlog Priorizado
-1, 2, 3, 5, 8, 13, 21
+
 | **Prioridad** | **Id** | **Historia** | **PHU** | **Sprint 1** | **Sprint 2** | **Sprint 3** |
 |-----|-----|----|-----|----|-----|----|
 | 1 | [HU001](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90001) | Búsqueda de inmuebles. | 21 | X |-----|----|

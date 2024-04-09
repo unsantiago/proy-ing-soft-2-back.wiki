@@ -16,4 +16,4 @@ Este es el primer sprint del proyecto MiKa Za. A continuación se presenta las h
 |-----|------|----|
 | 1 | 04/04/2024 - 22:00 | [Ver evidencia](Daily-S-1-D-1) |
 | 2 | 07/04/2024 - 15:00 | [Ver evidencia](Daily-S-1-D-2) |
-| 3 | ------------------ | [Ver evidencia](Daily-S-1-D-3) |
+| 3 | Progr. 10/04/2024 | [Ver evidencia](Daily-S-1-D-3) |

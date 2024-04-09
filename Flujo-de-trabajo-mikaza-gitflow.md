@@ -8,7 +8,7 @@
 
 
 **Branches de funcionalidad:** 
-* feature/<HU>: Se utilizan para desarrollar nuevas funcionalidades. Se crean a partir de develop y se fusionan de vuelta en develop una vez que la funcionalidad está completa.  
+* feature/HUXXX: Se utilizan para desarrollar nuevas funcionalidades. Se crean a partir de develop y se fusionan de vuelta en develop una vez que la funcionalidad está completa.  
 
 
 **Branches de publicación:** 

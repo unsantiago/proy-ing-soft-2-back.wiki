@@ -1,5 +1,5 @@
 ## Sprint 1
-Este es el primer sprint del proyecto MiKa Za. A continuación se presenta las historias de usuario que serán desarrolladas:  
+Este es el primer sprint (desde: 04/04/2024 a 18/04/2024) del proyecto MiKa Za. A continuación se presenta las historias de usuario que serán desarrolladas:  
 
 
 | **Prioridad** | **Id** | **Historia** | **PHU** | Responsable |
@@ -17,3 +17,5 @@ Este es el primer sprint del proyecto MiKa Za. A continuación se presenta las h
 | 1 | 04/04/2024 - 22:00 | [Ver evidencia](Daily-S-1-D-1) |
 | 2 | 07/04/2024 - 15:00 | [Ver evidencia](Daily-S-1-D-2) |
 | 3 | Progr. 10/04/2024 | [Ver evidencia](Daily-S-1-D-3) |
+| 4 | Progr. 13/04/2024 | [Ver evidencia](Daily-S-1-D-4) |
+| 5 | Progr. 16/04/2024 | [Ver evidencia](Daily-S-1-D-5) |

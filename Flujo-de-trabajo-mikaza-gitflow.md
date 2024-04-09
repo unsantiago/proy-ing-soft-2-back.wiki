@@ -12,8 +12,8 @@
 
 
 **Branches de publicación:** 
-* release/<version>: Se utilizan para preparar una nueva versión del software para ser lanzada. Se crean a partir de develop y una vez que están listas se fusionan tanto en develop como en master.
-* hotfix/<nombre>: Se utilizan para corregir problemas críticos en la versión actual del software que se encuentra en master. Se crean a partir de master y una vez que están listas se fusionan tanto en master como en develop.  
+* release/version-x.x.x: Se utilizan para preparar una nueva versión del software para ser lanzada. Se crean a partir de develop y una vez que están listas se fusionan tanto en develop como en master.
+* hotfix/nombre: Se utilizan para corregir problemas críticos en la versión actual del software que se encuentra en master. Se crean a partir de master y una vez que están listas se fusionan tanto en master como en develop.  
 
 
 Por lo que, el flujo de trabajo será de la siguiente manera:

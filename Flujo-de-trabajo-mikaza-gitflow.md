@@ -4,9 +4,13 @@
 
 **Branches principales:** 
 * master: Representa la última versión estable del proyecto
-* develop: Representa el estado actual del desarrollo, incluyendo todas las funcionalidades completadas que aún no se han lanzado. 
+* develop: Representa el estado actual del desarrollo, incluyendo todas las funcionalidades completadas que aún no se han lanzado.  
+
+
 **Branches de funcionalidad:** 
-* feature/<HU>: Se utilizan para desarrollar nuevas funcionalidades. Se crean a partir de develop y se fusionan de vuelta en develop una vez que la funcionalidad está completa. 
+* feature/<HU>: Se utilizan para desarrollar nuevas funcionalidades. Se crean a partir de develop y se fusionan de vuelta en develop una vez que la funcionalidad está completa.  
+
+
 **Branches de publicación:** 
 * release/<version>: Se utilizan para preparar una nueva versión del software para ser lanzada. Se crean a partir de develop y una vez que están listas se fusionan tanto en develop como en master.
 * hotfix/<nombre>: Se utilizan para corregir problemas críticos en la versión actual del software que se encuentra en master. Se crean a partir de master y una vez que están listas se fusionan tanto en master como en develop.  

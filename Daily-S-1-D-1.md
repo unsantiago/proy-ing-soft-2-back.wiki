@@ -5,7 +5,7 @@ Abril 04/2024
 
 ### Asistentes  
 
-Asistente 1: Leni Santiago Prieto Aldana
+Asistente 1: Leni Santiago Prieto Aldana  
 Asistente 2: Mónica Natalia Gallego Gómez
 
 

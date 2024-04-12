@@ -12,6 +12,6 @@
 **Backlog**
 * [Backlog Priorizado](Backlog-priorizado)
 -----
-**Sprints**
+**Dailys**
 * [Sprint 1](Sprint-1)
 -----

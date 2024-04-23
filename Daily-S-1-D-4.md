@@ -6,7 +6,6 @@ Abril 11/2024
 ### Asistentes  
 
 Asistente 1: Leni Santiago Prieto Aldana  
-Asistente 2: Mónica Natalia Gallego Gómez  
 
 
 | **Asistente Nro** | **¿Qué hizo?** | **¿Qué hace?** | **¿Qué hará?** |

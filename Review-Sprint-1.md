@@ -1,5 +1,5 @@
 ## Review - Sprint 1
-Este es el primer sprint (desde: 04/04/2024 a 23/04/2024) del proyecto MiKa Za. A continuación se presenta las historias de usuario que serán desarrolladas:  
+Este es el primer sprint (desde: 04/04/2024 a 23/04/2024) del proyecto MiKa Za. A continuación se presenta la historia de usuario que será desarrollada:  
 
 
 | **Desarrollador** | **Historia de Usuario** | **Porcentaje de cumplimiento** |

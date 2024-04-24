@@ -1,0 +1,5 @@
+![S1EV1](https://github.com/unsantiago/proy-ing-soft-2-back/assets/89875036/94997d07-f45e-40e7-af02-7f282ecbbc28)
+![S1EV2](https://github.com/unsantiago/proy-ing-soft-2-back/assets/89875036/af2b97bd-c7cb-48ef-8280-1bc8975408c4)
+![S1EV3](https://github.com/unsantiago/proy-ing-soft-2-back/assets/89875036/c251014b-da57-4b9c-aaa9-045f8796bff4)
+![S1EV4](https://github.com/unsantiago/proy-ing-soft-2-back/assets/89875036/82d338f9-9e73-4162-8219-d81d04f4b442)
+![S1EV5](https://github.com/unsantiago/proy-ing-soft-2-back/assets/89875036/f2aed8cb-633d-4d41-82ed-0ff3a38ac7f6)

@@ -13,8 +13,8 @@ Este es el primer sprint (desde: 04/04/2024 a 23/04/2024) del proyecto MiKa Za. 
 | **¿Qué funciona?** | **Evidencia** |
 |-----|------|
 | La carga de datos iniciales en la BD al inicial la aplicación SpringBoot | [Ver evidencia](Review-1-EV-1) |
-| 2 | [Ver evidencia](Review-1-EV-2) |
-| 3 | [Ver evidencia](Review-1-EV-3) |
+| Pruebas método GET en todas las entidades | [Ver evidencia](Review-1-EV-2) |
+| Interfaz gráfica de búsqueda de inmuebles | [Ver evidencia](Review-1-EV-3) |
 | 4 | [Ver evidencia](Review-1-EV-4) |
 | 5 | [Ver evidencia](Review-1-EV-5) |
 | 6 | [Ver evidencia](Review-1-EV-6) |

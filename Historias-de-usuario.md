@@ -17,12 +17,3 @@
 | [HU-015](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900015) | Confirmación de Registro por Correo | Después de registrarme, como usuario, quiero recibir un correo de confirmación con un enlace de activación de cuenta para poder iniciar sesión con normalidad | @MonicaNGG | RQ-00 |
 | [HU-016](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900016) | Acceso a Perfil y Calificación de Experiencias | Como usuario registrado, quiero tener la opción de acceder a mi perfil en la aplicación para gestionar mis datos y poder calificar mis experiencias con las últimas reservas | @MonicaNGG | RQ-00 |
 | [HU-017](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900017) | Administrar roles de usuario | Como administrador de la plataforma, quiero poder crear usuarios con rol de funcionario, para que puedan acceder a funcionalidades administrativas de la aplicación. | @unsantiago | RQ-06 |
-| [HU-018](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900018) |  |  |  |
-| [HU-019](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900019) |  |  |  |
-| [HU-020](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900020) |  |  |  |
-| [HU-021](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900021) |  |  |  |
-| [HU-022](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900022) |  |  |  |
-| [HU-023](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900023) |  |  |  |
-| [HU-024](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900024) |  |  |  |
-| [HU-025](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900025) |  |  |  |
-| [HU-026](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%900026) |  |  |  |

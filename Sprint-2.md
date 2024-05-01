@@ -1,5 +1,5 @@
 ## Planning Sprint 2
-Este es el segundo sprint (desde: 30/04/2024 a 14/05/2024) del proyecto MiKa Za. A continuación se presenta las historias de usuario que serán desarrolladas:  
+Este es el segundo sprint (desde: 30/04/2024 a 16/05/2024) del proyecto MiKa Za. A continuación se presenta las historias de usuario que serán desarrolladas:  
 
 
 | **Prioridad** | **Id** | **Historia** | **PHU** | Responsable |

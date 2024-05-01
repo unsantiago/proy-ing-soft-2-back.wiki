@@ -5,7 +5,9 @@ Este es el segundo sprint (desde: 30/04/2024 a 14/05/2024) del proyecto MiKa Za.
 | **Prioridad** | **Id** | **Historia** | **PHU** | Responsable |
 |-----|-----|----|-----|----|
 | 1 (Deuda técnica 30%) | [HU001](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90001) | Búsqueda de inmuebles. | 21 | @unsantiago |
-| 2 | [HU002](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90002) | Visualización de información detallada del inmueble. | 8 | @unsantiago |
+| 2 | [HU002](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90002) | Visualización de información detallada del inmueble. | 5 | @unsantiago |
+| 2 | [HU003](https://github.com/unsantiago/proy-ing-soft-2/wiki/HU%E2%80%90003) | Verificar disponibilidad del inmueble. | 3 | @unsantiago |
+
 
 
 

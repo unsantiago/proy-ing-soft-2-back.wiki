@@ -18,5 +18,6 @@
 -----
 **Reviews**
 * [Sprint 1](Review-Sprint-1)
+* [Sprint 2](Review-Sprint-2)
 -----
 
